@@ -1,0 +1,121 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 30px;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+h1,
+h2 {
+    color: #0056b3;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+
+#employeeList {
+    list-style: none;
+    padding: 0;
+}
+
+.employee-item {
+    background: #ffffff;
+    margin-bottom: 12px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    transition: box-shadow 0.3s ease;
+}
+
+.employee-item:hover {
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.name {
+    font-weight: bold;
+    font-size: 1.1em;
+    min-width: 150px;
+    color: #2c3e50;
+}
+
+.status-message {
+    font-style: italic;
+    margin: 0 15px;
+    min-width: 250px;
+}
+
+.action-section {
+    display: flex;
+    align-items: center;
+}
+
+input[type="time"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.arrive-btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.arrive-btn:hover {
+    background-color: #0056b3;
+}
+
+.depart-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.depart-btn:hover {
+    background-color: #c82333;
+}
+
+.departure-section .departure-time-input {
+    background-color: #fff3cd;
+}
+
+#newEmployeeForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#newEmployeeForm h2 {
+    flex-basis: 100%;
+    margin-bottom: 5px;
+}
+
+#newEmployeeForm input[type="text"],
+#newEmployeeForm input[type="time"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    flex-grow: 1;
+    min-width: 120px;
+}
+
+#addEmployeeAndArriveBtn {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+}
+
+#addEmployeeAndArriveBtn:hover {
+    background-color: #1e7e34;
+}

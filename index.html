@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des Arrivées et Départs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Gestion du Temps de Travail</h1>
+    <p>Heure d'arrivée normale : <span style="font-weight: bold; color: green;">09:00</span></p>
+
+    <div id="newEmployeeForm">
+        <h2>S'enregistrer maintenant</h2>
+        <input type="text" id="newFirstName" placeholder="Prénom" required>
+        <input type="text" id="newLastName" placeholder="Nom" required>
+        <input type="time" id="newArrivalTime" value="09:00" required>
+        <button id="addEmployeeAndArriveBtn">Enregistrer l'arrivée</button>
+    </div>
+    <h2>Liste des Employés Présents</h2>
+    
+    <ul id="employeeList">
+        </ul>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
